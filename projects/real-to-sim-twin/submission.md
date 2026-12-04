@@ -2,8 +2,6 @@
 
 **Object:** a Colgate Total toothpaste box (printed paperboard with the tube inside), 197 x 48 x 41 mm, 190 g.
 
-**Drive folder (view-only):** PASTE-YOUR-LINK-HERE
-
 **Fallbacks:** none. Every stage (1, 2, 3, 4, 4b, 5 and 6) ran on my own object and passed.
 
 ## Shortfalls
